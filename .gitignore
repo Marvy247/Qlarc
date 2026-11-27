@@ -2,7 +2,8 @@
 out/
 cache/
 broadcast/
-lib/
+# Solidity dependencies (submodules), not application libraries
+/lib/
 
 # Env
 .env
