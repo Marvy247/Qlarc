@@ -1,0 +1,22 @@
+# Foundry
+out/
+cache/
+broadcast/
+lib/
+
+# Env
+.env
+.env.local
+*.env
+dashboard/.env.local
+dashboard/.env
+
+# Node
+node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/tsconfig.tsbuildinfo
+
+# Editor / OS
+.DS_Store
+*.log
