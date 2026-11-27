@@ -3,14 +3,24 @@ import { LC_ABI } from "./abi"
 
 export { LC_ABI }
 
-export const LC_ADDRESS = (process.env.NEXT_PUBLIC_LC_ADDRESS ?? "") as Address | ""
+/**
+ * Defaults come from `deployments/testnet.json`, the one live Diana deployment,
+ * so a fresh clone and the hosted demo read the real contract even before
+ * anyone fills in `.env.local`. A newer deployment overrides them with
+ * `NEXT_PUBLIC_LC_ADDRESS` / `NEXT_PUBLIC_DEPLOYMENT_BLOCK`.
+ */
+const DEFAULT_LC_ADDRESS = "0x18262cE4C598bC8Ec9953481e564A9dfe0e17e6F"
+const DEFAULT_DEPLOYMENT_BLOCK = "10852807"
+
+export const LC_ADDRESS = (process.env.NEXT_PUBLIC_LC_ADDRESS ??
+  DEFAULT_LC_ADDRESS) as Address | ""
 
 export const isDeployed =
   LC_ADDRESS.length === 42 && LC_ADDRESS.startsWith("0x")
 
 /** First block to scan for LC events. Set after deployment to avoid genesis scans. */
 export const DEPLOYMENT_BLOCK = BigInt(
-  process.env.NEXT_PUBLIC_DEPLOYMENT_BLOCK ?? "0",
+  process.env.NEXT_PUBLIC_DEPLOYMENT_BLOCK ?? DEFAULT_DEPLOYMENT_BLOCK,
 )
 
 export type LCView = {

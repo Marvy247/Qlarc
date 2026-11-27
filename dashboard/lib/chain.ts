@@ -69,7 +69,9 @@ export const RECEIPTS_TARGET =
  * After deployment, record the observed address in `deployments/testnet.json`
  * and set `NEXT_PUBLIC_LC_QOR1` to label it `Configured`.
  */
-export const LC_QOR1 = process.env.NEXT_PUBLIC_LC_QOR1 ?? ""
+export const LC_QOR1 =
+  process.env.NEXT_PUBLIC_LC_QOR1 ??
+  "qor1rqnzeex9nz7gajv4xjq72e9fmlswzln0r0g324"
 
 /** Minimal PQ precompile ABI used by the verifier's signature re-check. */
 export const PQC_ABI = [

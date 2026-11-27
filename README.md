@@ -151,8 +151,10 @@ forge test -vvv
 ```bash
 cd dashboard
 cp .env.example .env.local
-# paste NEXT_PUBLIC_LC_ADDRESS, NEXT_PUBLIC_LC_QOR1 and NEXT_PUBLIC_DEPLOYMENT_BLOCK
-# from deployments/testnet.json, then:
+# Optional for the current deployment: the app already defaults to the contract,
+# block and qor1 sender recorded in deployments/testnet.json. Override
+# NEXT_PUBLIC_LC_ADDRESS, NEXT_PUBLIC_LC_QOR1 and NEXT_PUBLIC_DEPLOYMENT_BLOCK
+# only when you deploy a different contract, then:
 npm install
 npm run dev
 ```
