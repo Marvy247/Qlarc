@@ -1,0 +1,9 @@
+{
+  "name": "Qlarc",
+  "short_name": "Qlarc",
+  "description": "Quantum-safe, document-conditioned letters of credit on QoreChain.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0284c7"
+}
