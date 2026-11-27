@@ -1,0 +1,15 @@
+{
+  "name": "qlarc-seed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deploy-time seeding for Qlarc: register PQ keys, create and advance LCs, write the manifest",
+  "scripts": {
+    "seed": "node seed.mjs"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "^0.7.1",
+    "@qorechain/sdk": "^0.14.0",
+    "viem": "^2.21.0"
+  }
+}
