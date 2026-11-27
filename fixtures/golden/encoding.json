@@ -1,0 +1,82 @@
+{
+  "chainId": 9800,
+  "contract": "0x1234567890123456789012345678901234567890",
+  "lcId": 1,
+  "applicant": "0x1111111111111111111111111111111111111111",
+  "beneficiary": "0x2222222222222222222222222222222222222222",
+  "issuingBank": "0x3333333333333333333333333333333333333333",
+  "advisingBank": "0x4444444444444444444444444444444444444444",
+  "arbitrator": "0x5555555555555555555555555555555555555555",
+  "amount": "1000000000",
+  "expiry": 1767225600,
+  "arbitrationDeadline": 1768435200,
+  "nonce": 0,
+  "timestamp": 1767225600,
+  "terms": {
+    "termsJson": "{\"version\":\"QLARC-TERMS-1\",\"applicant\":\"0x1111111111111111111111111111111111111111\",\"beneficiary\":\"0x2222222222222222222222222222222222222222\",\"issuingBank\":\"0x3333333333333333333333333333333333333333\",\"advisingBank\":\"0x4444444444444444444444444444444444444444\",\"arbitrator\":\"0x5555555555555555555555555555555555555555\",\"amount\":\"1000000000\",\"currency\":\"fUSD\",\"expiry\":1767225600,\"arbitrationDeadline\":1768435200,\"goods\":\"1,000 solar inverters\",\"incoterm\":\"CIF\",\"documents\":[\"COMM_INV\",\"PACK_LIST\",\"BILL_LADING\"]}",
+    "termsHash": "0x6d2dc750817e3f8bbe3faab0c3d77b19b509a36e121dbc95835ce455f3a67f24"
+  },
+  "documents": {
+    "documentCount": 3,
+    "docsRoot": "0x45d1e92337b55e447dd5d0154d116a7ffebe0e3d69a221d6054fda38bf144511",
+    "disclosureHash": "0xb31f72d166eb0841453b5cd0e842152c8c0407a3b49f0b805aae06d2ba97e0af",
+    "docs": [
+      {
+        "index": 0, "treeSize": 3, "docType": 0, "issuerRole": 1, "issuedAt": 1767225600,
+        "contentHash": "0x322ef370b8ea5197573c5849712996c3cd479c9dc47071c4ba1b8c956bfc18ba",
+        "leafHash": "0x7064f23ca766655761723f88bba9e51d53bb5955e1258a7b0590a0f58b7a1289",
+        "leafNode": "0x00514a86d32c950d821b5d5587b1489464a2a1d2be5611574be20e9677d4a29d",
+        "proof": ["0x6f1dbb25330a2d502db314195d73e127fc041e5b80138871e82448f5ef3ba30d", "0x1a277e78056869a72da49b4636a7de4db1f0e18806dad4fb5d11e4531fc6a025"]
+      },
+      {
+        "index": 1, "treeSize": 3, "docType": 1, "issuerRole": 1, "issuedAt": 1767225600,
+        "contentHash": "0xa469ada3faf03befaaa631c1be204c1b0a557e97367ec00abed554d9437b76c1",
+        "leafHash": "0xb43885beb28dbcb736e59da0bf8ae7c0c6512a12c0108df8943ba869c3fd8b12",
+        "leafNode": "0x6f1dbb25330a2d502db314195d73e127fc041e5b80138871e82448f5ef3ba30d",
+        "proof": ["0x00514a86d32c950d821b5d5587b1489464a2a1d2be5611574be20e9677d4a29d", "0x1a277e78056869a72da49b4636a7de4db1f0e18806dad4fb5d11e4531fc6a025"]
+      },
+      {
+        "index": 2, "treeSize": 3, "docType": 2, "issuerRole": 1, "issuedAt": 1767225600,
+        "contentHash": "0x9a48c05c5bd820e5399529229d462f917a8a43e0b7efc41e72cf1e5975b36a7d",
+        "leafHash": "0x3e723f6700b862002bf982d442f96e1368e345936593c7206d88d67d97a01129",
+        "leafNode": "0x1a277e78056869a72da49b4636a7de4db1f0e18806dad4fb5d11e4531fc6a025",
+        "proof": ["0x720dd4977648f2fbde1046415eb5484b70ee538674ab0fe143ac35c4b4c44260"]
+      }
+    ]
+  },
+  "digests": {
+    "createPayloadHash": "0xa9e13bc6152cbc626852bfd9558bfb9faf37054c66580adc04928968fddd058b",
+    "createDigest": "0x6a808e207ba3b4be5e65d18a5dbd12dba043f8822efa203fd4d4ac203a3abc4e",
+    "acceptPayloadHash": "0x589892b2e661d5aaf70ac5ffe3f590b1da3ad25a75dd986d12ef90e4d0457370",
+    "acceptDigest": "0x95319b14532306cf740e41722b0b0728d54c1f28ab088f74eb4bada6ce959825",
+    "presentPayloadHash": "0x0ffc0ccdfada57ade0cd5c76291016c90c0bd251e1c7212e1683119a2d24f04e",
+    "presentDigest": "0xa037a40526e3377358541528d91de825dd50c443559ddb017deac4d39e511b9b",
+    "approvePayloadHash": "0x49567dc3c7ae2e25da766f16330cd183a0085fc8ce7270eeac03819b74600e17",
+    "approveDigest": "0xd86ff96e8443340ffbb21382c513050701b0f72ed0d8da62bbd454b99f58a873",
+    "discrepancyPayloadHash": "0xd7a8d9026f37a812786e38a3a2528c3ddaf6fbd46f56176163285c2935763f8f",
+    "discrepancyDigest": "0x771ce7552d401a5edc85d3dda2c3d82b8ee4662c1ab660f649da0095322ec658",
+    "resolvePayloadHash": "0xd94f8f8197df78561ea8046205752beb3d07c67694e7e67f32ecd8a9567c47bf",
+    "resolveDigest": "0x212d0bdc9e4871b5dc9f7593e4028806edbee84069fb4fc6e1eb0ed579115c3c"
+  },
+  "keys": {
+    "pubkeyHash": "0xabababababababababababababababababababababababababababababababab",
+    "keyPossessionDigest": "0x02f1ba54e5d6eb81413ea53e1ac1613fa6f317651e28f386273403237afb4d0a",
+    "oldPubkeyHash": "0xabababababababababababababababababababababababababababababababab",
+    "newPubkeyHash": "0xcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+    "newVersion": 2,
+    "keyRotationDigest": "0x5715f186e111980fb1a08c594eb224d09d217f9d86d92c8b1741cfcc2736ae3f"
+  },
+  "notes": [
+    {"event":"CREA","state":"C","note":"QLARC1|1|CREA|C|1000000000|6d2dc750|1767225600","hash":"0x962909425711e741863a468a388958bc1883802f0eeaba466c7972f518e804cf"},
+    {"event":"ACCP","state":"A","note":"QLARC1|1|ACCP|A|1000000000|00000000|1767225600","hash":"0x856447d7082c4dae2ae54e82f2ba0edca0f4fbd94e6f17466d27bb05905b83ec"},
+    {"event":"PRES","state":"P","note":"QLARC1|1|PRES|P|1000000000|45d1e923|1767225600","hash":"0x8eadb2dcdaa11830bfc53c04a7275eb3d4b3dd4b630c89f704e7be787b77b90e"},
+    {"event":"APPR","state":"P","note":"QLARC1|1|APPR|P|1000000000|45d1e923|1767225600","hash":"0x8271a17db0133586795a79c35819c2fa3feefd8368cbce59d2bd34c8b2a8b37c"},
+    {"event":"DISC","state":"D","note":"QLARC1|1|DISC|D|1000000000|856a173e|1767225600","hash":"0x6053c4b5712f7a62c980c57c1979d1c840569a507ec4a7642d7ff4cfa23427fc"},
+    {"event":"RESL","state":"S","note":"QLARC1|1|RESL|S|1000000000|25276c1c|1767225600","hash":"0x0f41867987cc5070cb019f065c3b29059ca3ffda055053bbf4a273263f882644"},
+    {"event":"RESL","state":"R","note":"QLARC1|1|RESL|R|1000000000|25276c1c|1767225600","hash":"0xf142baf28bb8b3a209ceb2408db1db879e9241326c8d4d9fec1bd0e2cd3c6aff"},
+    {"event":"SETL","state":"S","note":"QLARC1|1|SETL|S|1000000000|45d1e923|1767225600","hash":"0x61033f9db95ecf67e9a71a2be3a59d35ab546359b410c832952fbcd68971aeb1"},
+    {"event":"EXPR","state":"R","note":"QLARC1|1|EXPR|R|1000000000|00000000|1767225600","hash":"0xa74f5873fb43b6335efbb5b88b545fd64aff2f98338cd8570d17c2c94f835a8a"},
+    {"event":"SILN","state":"S","note":"QLARC1|1|SILN|S|1000000000|45d1e923|1767225600","hash":"0x84a56753203117f4e235c3cdaf89513d9018226d9a8dda32658ed015a0676334"},
+    {"event":"TOUT","state":"R","note":"QLARC1|1|TOUT|R|1000000000|00000000|1767225600","hash":"0x33716b606c148015d8d18462a21d266ce066378a9c0406a2c1bc391b3fd45f19"}
+  ]
+}
