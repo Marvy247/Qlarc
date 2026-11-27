@@ -11,6 +11,9 @@ two-lane verifier.
 
 > **Track:** Cross-VM · **Network:** QoreChain Diana testnet (EVM chain ID 9800) ·
 > **Status:** hackathon build, testnet only
+>
+> **Live app:** [qlarc.vercel.app](https://qlarc.vercel.app) ·
+> **Source:** [github.com/Marvy247/Qlarc](https://github.com/Marvy247/Qlarc)
 
 ![Qlarc landing page](assets/screenshots/landing.jpg)
 
@@ -135,7 +138,7 @@ docs/                           product, contract, encoding, frontend, verifier,
 ### Contracts
 
 ```bash
-git clone --recursive <REPO_URL> qlarc
+git clone --recursive https://github.com/Marvy247/Qlarc.git qlarc
 cd qlarc
 # Dependencies are git submodules. If the clone was not recursive:
 git submodule update --init --recursive
@@ -174,6 +177,7 @@ five seeded states, is in [`docs/08-DEPLOYMENT-RUNBOOK.md`](docs/08-DEPLOYMENT-R
 
 | Item | Value |
 |---|---|
+| Live app | [qlarc.vercel.app](https://qlarc.vercel.app) |
 | Network | QoreChain Diana testnet |
 | EVM chain ID | `9800` |
 | EVM RPC | `https://evm-testnet.qore.host` |

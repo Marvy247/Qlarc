@@ -14,8 +14,8 @@ Never invent an address, transaction, or seeded state.
 | Title | **Qlarc — quantum-safe letters of credit** |
 | Tagline | Documents decide. Signatures prove. The chain remembers. |
 | Track | Cross-VM |
-| Repo | `<REPO_URL>` (public, MIT) |
-| Live app | `<DEPLOYED_APP_URL>` |
+| Repo | <https://github.com/Marvy247/Qlarc> (public, MIT) |
+| Live app | <https://qlarc.vercel.app> |
 | Demo video | `<VIDEO_URL>` (≤3:00) |
 | Cover | `assets/cover.jpg` (16:9) |
 | Contract | `0x18262cE4C598bC8Ec9953481e564A9dfe0e17e6F` (block 10852807) |
