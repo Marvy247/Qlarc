@@ -38,6 +38,7 @@ to Qlarc; do not create a second frontend.
 10. `docs/09-DEMO-AND-SUBMISSION.md` — video, cover, submission copy.
 11. `docs/10-RISKS-AND-OPEN-QUESTIONS.md` — unknowns and honest limitations.
 12. `docs/11-TASK-BOARD.md` — granular tasks, owners, dependencies.
+13. `docs/12-DEMO-VIDEO-PROMPT.md` — demo video prompt, narration, cards, QA.
 
 ## 3. Non-negotiable rules
 

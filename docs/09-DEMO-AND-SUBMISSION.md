@@ -45,7 +45,8 @@ Never invent an address, transaction, or seeded state.
 
 ## 2. Demo video (≤3:00)
 
-Record segments separately, then cut. Hard stop at 2:55.
+Record segments separately, then cut. Hard stop at 2:55. A machine-ready prompt plus
+narration, cards, ffmpeg recipe, and QA list live in [`12-DEMO-VIDEO-PROMPT.md`](12-DEMO-VIDEO-PROMPT.md).
 
 | Time | Shot | What to say |
 |---:|---|---|
