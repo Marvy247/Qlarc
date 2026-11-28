@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:20,000
+A letter of credit is a promise the bank pays when the documents match.
+Qlarc puts that rule where nobody can quietly edit it.
+
+2
+00:00:20,000 --> 00:00:45,000
+Every credit sits in its own state, and the contract is the only source of truth.
+
+3
+00:00:45,000 --> 00:01:10,000
+The documents are committed as one Merkle root, and only the leaves
+the beneficiary chooses are ever revealed.
+
+4
+00:01:10,000 --> 00:01:35,000
+The second approval releases funds and writes the Native receipt in the same
+transaction. If one fails, both fail.
+
+5
+00:01:35,000 --> 00:01:55,000
+Ask the verifier about something that does not exist and it says so.
+
+6
+00:01:55,000 --> 00:02:15,000
+A discrepancy carries a reason and a deadline, and every waiting state
+has a deterministic exit.
+
+7
+00:02:15,000 --> 00:02:35,000
+One contract, no owner, no pause, no upgrade, no rescue.
+
+8
+00:02:35,000 --> 00:02:55,000
+It proves a signature, an inclusion and a receipt, not that the goods exist
+or that a bank is solvent. That narrow promise is the honest one.

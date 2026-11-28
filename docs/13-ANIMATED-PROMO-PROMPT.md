@@ -4,6 +4,15 @@ For Claude on the web, which cannot read this repository. Everything it needs is
 prompt below: facts, copy, timing, and the constraint that it must not fake the app. It
 produces one HTML file you screen-record; it cannot render an mp4 itself.
 
+The prompt was used once. Its output is in the repo root (`qlarc-promo.html`,
+`qlarc-promo.srt`) and the rendered draft is `assets/demo/qlarc-promo.mp4`:
+1920x1080, 30fps, exactly 175s, silent, captions burned in.
+
+Re-render after any edit to the HTML with `node tools/video/render-promo.mjs` — headless
+Chrome seeks every frame via the page's `?t=` hook and pipes them into ffmpeg, so nothing
+drops or drifts. Takes ~15 minutes. Add `--no-captions` for a clean plate to lay a
+voiceover under, and `FROM=`/`TO=` to test a single scene in seconds.
+
 If the seeded portfolio changes (a sixth LC, a redeploy), update the two numbers the prompt
 allows — "five states" and the contract address — before pasting.
 

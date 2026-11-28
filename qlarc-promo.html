@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Qlarc</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--t:0}
+html,body{margin:0;height:100%;background:#050912;overflow:hidden;font-family:system-ui,Helvetica,Arial,sans-serif}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;background:#0b1220;color:#e8eef6;overflow:hidden}
+.s{position:absolute;inset:0;display:none}.s.on{display:block}
+.t{position:absolute;left:160px;top:100px;width:1600px}
+h1{margin:0;font:600 80px/1.1 system-ui,Helvetica,Arial,sans-serif;letter-spacing:-1px}
+.t p{margin:20px 0 0;font-size:36px;line-height:1.3}
+svg{position:absolute;inset:0;width:1920px;height:1080px;fill:none;stroke:#e8eef6;stroke-width:2;overflow:visible}
+svg *{transform-box:fill-box;transform-origin:center}
+svg text{fill:#e8eef6;stroke:none;font-family:system-ui,Helvetica,Arial,sans-serif}
+.c{stroke:#64d2ff}.sl{stroke:#64748b}.am{stroke:#ffb454}.bg{fill:#0b1220}
+#wm{position:absolute;left:48px;bottom:36px;font-size:20px;opacity:0}
+#cap{position:absolute;left:210px;width:1500px;bottom:70px;text-align:center;font-size:30px;line-height:1.35;display:none;background:#0b1220;padding:8px 0}
+#pb{position:absolute;left:0;bottom:0;height:1px;background:#e8eef6;opacity:0;width:calc(var(--t) / 175 * 100%)}
+#pb.v{opacity:.3}
+</style></head><body>
+<div id="stage">
+
+<section class="s" id="s0"><div class="t"><h1>Letters of credit settle on proof.</h1><p>Documents decide. Signatures prove. The chain remembers.</p></div>
+<svg viewBox="0 0 1920 1080">
+<g id="doc"><rect class="c" x="880" y="720" width="160" height="160" rx="6"/><path d="M905 790H1015M905 820H1015M905 850H985"/><circle class="c" cx="960" cy="752" r="14"/></g>
+<g id="box"><rect class="c bg" x="800" y="700" width="320" height="190" rx="8"/></g>
+<rect id="lid" class="c bg" x="790" y="664" width="340" height="36" rx="6"/>
+<g id="kh"><circle class="c" cx="960" cy="810" r="18"/><path class="c" d="M960 828V874"/></g>
+</svg></section>
+
+<section class="s" id="s1"><div class="t"><h1>Every credit, in one contract.</h1><p>Created · Accepted · Presented · Settled · Discrepant</p></div>
+<svg viewBox="0 0 1920 1080" id="v1"></svg></section>
+
+<section class="s" id="s2"><div class="t"><h1>Documents decide.</h1><p>One Merkle root. Only the leaves you choose are revealed.</p></div>
+<svg viewBox="0 0 1920 1080" id="v2"></svg></section>
+
+<section class="s" id="s3"><div class="t"><h1>Two lanes, one transaction.</h1><p>EVM state and the Native receipt move together, or neither moves.</p></div>
+<svg viewBox="0 0 1920 1080">
+<path id="ln1" class="sl" d="M160 600H1760"/><path id="ln2" class="sl" d="M160 840H1760"/>
+<text id="lb1" x="160" y="566" font-size="28" style="fill:#64748b">EVM</text>
+<text id="lb2" x="160" y="806" font-size="28" style="fill:#64748b">Native · qday-receipts</text>
+<path id="lk" class="c" d="M960 640V800"/>
+<rect id="b1" class="c bg" x="900" y="560" width="120" height="80" rx="8"/>
+<rect id="b2" class="c bg" x="900" y="800" width="120" height="80" rx="8"/>
+<g id="rc"><rect class="c bg" x="1060" y="812" width="170" height="56" rx="10"/><text x="1145" y="851" font-size="28" text-anchor="middle">receipt</text></g>
+</svg></section>
+
+<section class="s" id="s4"><div class="t"><h1>Ask it something false.</h1><p>The verifier says no. It never fakes a pass.</p></div>
+<svg viewBox="0 0 1920 1080">
+<path id="ck" class="c" style="stroke-width:6" d="M820 660L920 760L1120 530"/>
+<path id="st" style="stroke-width:6" d="M780 520L1160 800"/>
+<g id="no"><rect class="sl" x="810" y="540" width="300" height="200" rx="16"/><text x="960" y="640" font-size="110" text-anchor="middle" dominant-baseline="middle">no</text></g>
+</svg></section>
+
+<section class="s" id="s5"><div class="t"><h1>Disputes have exits.</h1><p>Expiry refund · bank silence · arbitration timeout</p></div>
+<svg viewBox="0 0 1920 1080" id="v5"></svg></section>
+
+<section class="s" id="s6"><div class="t"><h1>No owner. No pause. No upgrade. No rescue.</h1><p>0x18262cE4C598bC8Ec9953481e564A9dfe0e17e6F on QoreChain Diana</p></div>
+<svg viewBox="0 0 1920 1080">
+<g id="kz"><rect class="sl" x="800" y="480" width="320" height="400" rx="24"/><circle class="sl" cx="960" cy="610" r="60"/><path class="sl" d="M930 650L990 650L1020 780L900 780Z"/></g>
+<path id="sk" d="M760 460L1160 900" style="stroke-width:4"/>
+</svg></section>
+
+<section class="s" id="s7"><div class="t"><h1>A narrow promise, kept.</h1><p>Proves signatures, inclusion and settlement. Not goods, not solvency.</p></div>
+<svg viewBox="0 0 1920 1080"><path id="rl" class="c" d="M160 560H1760"/></svg>
+<div id="url" style="position:absolute;left:160px;top:650px;font-size:44px;color:#64d2ff">qlarc.vercel.app · github.com/Marvy247/Qlarc</div></section>
+
+<div id="wm">Qlarc</div><div id="cap"></div><div id="pb"></div>
+</div>
+<script>
+const DUR=175,T=[0,20,45,70,95,115,135,155,175];
+const NAR=["A letter of credit is a promise the bank pays when the documents match. Qlarc puts that rule where nobody can quietly edit it.","Every credit sits in its own state, and the contract is the only source of truth.","The documents are committed as one Merkle root, and only the leaves the beneficiary chooses are ever revealed.","The second approval releases funds and writes the Native receipt in the same transaction. If one fails, both fail.","Ask the verifier about something that does not exist and it says so.","A discrepancy carries a reason and a deadline, and every waiting state has a deterministic exit.","One contract, no owner, no pause, no upgrade, no rescue.","It proves a signature, an inclusion and a receipt, not that the goods exist or that a bank is solvent. That narrow promise is the honest one."];
+const $=id=>document.getElementById(id);
+const E=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const P=(l,a,d=.6)=>E(Math.min(1,Math.max(0,(l-a)/d)));
+const fd=(el,p,dy=16,dx=0)=>{el.style.opacity=p;el.style.transform=`translate(${(1-p)*dx}px,${(1-p)*dy}px)`};
+const dr=(el,p)=>{const L=el._L||(el._L=el.getTotalLength());el.style.strokeDasharray=L;el.style.strokeDashoffset=L*(1-p);el.style.opacity=p>0?1:0};
+const NS='http://www.w3.org/2000/svg';
+
+// build repeated shapes
+$('v1').innerHTML=['Created','Accepted','Presented','Settled','Discrepant'].map((n,i)=>{const x=130+i*340;return `<g id="ch${i}"><rect class="c" x="${x}" y="560" width="300" height="110" rx="14"/><rect class="am" style="opacity:0" x="${x}" y="560" width="300" height="110" rx="14"/><text x="${x+150}" y="626" font-size="34" text-anchor="middle">${n}</text></g>`}).join('');
+let h='<path id="rt" class="c" d="M960 560V560"/>';
+for(let i=0;i<6;i++){const cx=360+i*240;h+=`<path class="c" id="ll${i}" d="M${cx} 760L960 610"/><g id="lf${i}"><rect x="${cx-50}" y="760" width="100" height="130" rx="6"/><path d="M${cx-28} 800H${cx+28}M${cx-28} 828H${cx+28}M${cx-28} 856H${cx+10}"/></g><text id="lt${i}" x="${cx}" y="950" font-size="28" text-anchor="middle" style="fill:${i==1||i==4?'#64d2ff':'#64748b'}">${i==1||i==4?'revealed':'hidden'}</text>`}
+h+='<g id="rg"><rect class="c bg" x="860" y="520" width="200" height="90" rx="14"/><text x="960" y="585" font-size="56" text-anchor="middle" style="fill:#64d2ff">#</text></g>';
+$('v2').innerHTML=h;
+const DO=['Expiry refund','Bank silence','Arbitration timeout'],CY=[520,700,880];
+$('v5').innerHTML='<g id="nd"><circle class="am" cx="400" cy="700" r="54"/><path class="am" d="M385 678V722M415 678V722"/></g>'+DO.map((n,i)=>`<path class="c" id="dl${i}" d="M454 700L1100 ${CY[i]}"/><g id="dr${i}"><rect class="c" x="1100" y="${CY[i]-65}" width="90" height="130" rx="6"/><circle class="c" cx="1170" cy="${CY[i]}" r="6"/><text x="1230" y="${CY[i]+12}" font-size="36">${n}</text></g>`).join('');
+
+const F=[
+l=>{const d=$('doc');d.style.transform=`translateY(${-360*(1-P(l,4,2.5))}px)`;d.style.opacity=P(l,3.4,.6);
+ fd($('box'),P(l,2));const lid=$('lid');lid.style.opacity=P(l,7.3,.3);lid.style.transform=`translateY(${-90*(1-P(l,7.5,.45))}px)`;fd($('kh'),P(l,8.8))},
+l=>{for(let i=0;i<5;i++)fd($('ch'+i),P(l,2.5+i*1.6),16);
+ const p=P(l,12,.7),g=$('ch4');g.children[0].style.opacity=1-p;g.children[1].style.opacity=p;g.children[2].style.fill=p>.5?'#ffb454':'#e8eef6'},
+l=>{for(let i=0;i<6;i++){const p=P(l,2+i*.3),sel=i==1||i==4,dm=P(l,12,.7),g=$('lf'+i);
+  g.style.opacity=p*(sel?1:1-.72*dm);g.style.transform=`translateY(${(1-p)*16-(sel?30*dm:0)}px) scale(${sel?1+.25*dm:1})`;
+  g.children[0].style.stroke=sel&&dm>.4?'#64d2ff':'#e8eef6';dr($('ll'+i),P(l,5,2.5));
+  $('ll'+i).style.opacity=(p>0&&l>5)?.8:0;const t=$('lt'+i);t.style.opacity=P(l,13);}
+ fd($('rg'),P(l,7.5))},
+l=>{dr($('ln1'),P(l,2,2));dr($('ln2'),P(l,2,2));fd($('lb1'),P(l,3));fd($('lb2'),P(l,3));
+ const b=P(l,6,.6);fd($('b1'),b,-40);fd($('b2'),b,-40);dr($('lk'),P(l,6.9,.8));
+ const r=$('rc'),p=P(l,9.5,.5);r.style.opacity=p;r.style.transform=`translateX(${440*P(l,10,6)}px)`},
+l=>{const k=$('ck'),s=$('st');dr(k,.7*P(l,3,2));const f=1-P(l,7.4,.6);
+ dr(s,P(l,6,.6));k.style.opacity=l>3?f:0;s.style.opacity=l>6?f:0;fd($('no'),P(l,8.6,.6),12)},
+l=>{fd($('nd'),P(l,2));for(let i=0;i<3;i++){const a=4.5+i*1.2;dr($('dl'+i),P(l,a,1));fd($('dr'+i),P(l,a+.8),14)}},
+l=>{fd($('kz'),P(l,2));dr($('sk'),P(l,5,1.2))},
+l=>{dr($('rl'),P(l,3,1.5));fd($('url'),P(l,4,.7),14)}
+];
+
+// clock
+let t=0,playing=true,tB=0,wB=0,capOn=false;
+const q=new URLSearchParams(location.search);
+if(q.has('t')){t=Math.max(0,Math.min(DUR,parseFloat(q.get('t'))||0));playing=false}
+const play=()=>{if(t>=DUR)t=0;tB=t;wB=performance.now();playing=true};
+const fit=()=>{$('stage').style.transform=`translate(-50%,-50%) scale(${Math.min(innerWidth/1920,innerHeight/1080)})`};
+addEventListener('resize',fit);fit();
+function render(){
+ document.documentElement.style.setProperty('--t',t.toFixed(3));
+ let i=0;while(i<7&&t>=T[i+1])i++;
+ document.querySelectorAll('.s').forEach((s,j)=>s.classList.toggle('on',j===i));
+ const l=t-T[i],s=$('s'+i);
+ fd(s.querySelector('h1'),P(l,.3),16);fd(s.querySelector('.t p'),P(l,1.2),16);
+ F[i](l);
+ $('wm').style.opacity=t>=20?.4:0;
+ const c=$('cap');c.style.display=capOn?'block':'none';c.textContent=NAR[i];
+}
+function frame(now){if(playing){t=tB+(now-wB)/1000;if(t>=DUR){t=DUR;playing=false}}render();requestAnimationFrame(frame)}
+if(playing){tB=t;wB=performance.now()}
+requestAnimationFrame(frame);
+addEventListener('keydown',e=>{const k=e.key.toLowerCase();
+ if(e.code==='Space'){e.preventDefault();playing?(playing=false):play()}
+ else if(k==='r'){t=0;play()}
+ else if(k==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+ else if(k==='c')capOn=!capOn});
+addEventListener('mousemove',e=>{const r=$('stage').getBoundingClientRect();$('pb').classList.toggle('v',e.clientY>r.bottom-200*(r.height/1080))});
+window.seek=x=>{t=Math.max(0,Math.min(DUR,x));tB=t;wB=performance.now()};
+</script></body></html>
