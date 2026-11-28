@@ -21,3 +21,7 @@ dashboard/tsconfig.tsbuildinfo
 # Editor / OS
 .DS_Store
 *.log
+
+# Demo video recordings and working files (synthetic test clips, not deliverables)
+/assets/demo/raw/
+/assets/demo/.work/

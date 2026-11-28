@@ -1,0 +1,75 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "maxSeconds": 175
+  },
+  "segments": [
+    {
+      "id": "01-hero",
+      "target": 20,
+      "url": "/",
+      "action": "Hero. One slow scroll to the 'Two lanes, one transition' section, then stop and hold.",
+      "narration": "A letter of credit is a promise: the bank pays the exporter when the documents match. In practice that promise lives in paper, email, and portals. Qlarc puts the rule where nobody can quietly edit it — one immutable contract on QoreChain."
+    },
+    {
+      "id": "02-dashboard",
+      "target": 25,
+      "url": "/dashboard",
+      "action": "Hold on the portfolio table. Hover the settled row, then the discrepant row. No clicks.",
+      "narration": "This is the portfolio, read live from the contract. Every credit sits in a different state: one settled, one presented, one accepted, one in dispute, one waiting. No database, no indexer — the chain is the source of truth, and this page can only read it."
+    },
+    {
+      "id": "03-lc-detail",
+      "target": 25,
+      "url": "/lc/1",
+      "action": "Top card, then scroll to the Merkle root and approvals, then to the EVM/Native timeline.",
+      "narration": "Inside a credit: five role addresses, each with a post-quantum key registered on-chain. The documents are committed as a single Merkle root, and only the leaves the beneficiary chooses are ever revealed. Both banks approved the same root before a cent moved."
+    },
+    {
+      "id": "04-verify-pass",
+      "target": 25,
+      "url": "/verify/1",
+      "action": "Hold on 'Verified on both lanes', then scroll through the individual checks.",
+      "narration": "The verifier is permissionless. It rebuilds the expected receipt from the EVM events, finds the matching Native transaction, checks the sender, and re-checks the ML-DSA-87 signature straight from calldata — no wallet, no relayer, nobody's word for it."
+    },
+    {
+      "id": "05-verify-fail",
+      "target": 20,
+      "url": "/verify/999",
+      "action": "Hold on the honest failure message. Let it sit long enough to read twice.",
+      "narration": "Now ask it about a letter that does not exist. It says so, plainly. Every result on this site is either backed by two lanes of evidence, or it is not a pass."
+    },
+    {
+      "id": "06-discrepancy",
+      "target": 20,
+      "url": "/lc/4",
+      "action": "Reason hash and state, then the arbitration deadline and the bounded exits.",
+      "narration": "Disputes are not a dead end. A discrepancy carries a reason hash and a deadline, and every waiting state has a deterministic exit — expiry refund, bank silence, or arbitration timeout. Funds do not lock because one party stops answering."
+    },
+    {
+      "id": "07-contract",
+      "target": 20,
+      "url": "/docs",
+      "action": "The deployment panel: contract address, block, receipts target. Stop here; do not open the explorer in the recording.",
+      "narration": "One contract, no owner, no pause, no upgrade, no rescue. Every address and transaction hash on screen is in the repository's deployment manifest. Open the explorer and compare — that is the whole point."
+    },
+    {
+      "id": "08-close",
+      "target": 20,
+      "url": "card",
+      "action": "Title card rendered offline (see section 3), not a screenshot of the app.",
+      "narration": "It proves a signature, an inclusion, and a receipt from the same transaction. It does not prove the goods exist, or that a bank is solvent. That narrow promise is the honest one — and it is enforced by code you can read.",
+      "card": {
+        "title": "Qlarc — quantum-safe letters of credit",
+        "lines": [
+          "One immutable contract. No owner. No pause. No upgrade. No rescue.",
+          "Proves: role signatures, document inclusion, two-lane settlement.",
+          "Does not prove: document authenticity, goods, or solvency.",
+          "github.com/Marvy247/Qlarc · qlarc.vercel.app"
+        ]
+      }
+    }
+  ]
+}
