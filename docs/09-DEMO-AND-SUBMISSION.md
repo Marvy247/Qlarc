@@ -45,19 +45,17 @@ Never invent an address, transaction, or seeded state.
 
 ## 2. Demo video (≤3:00)
 
-Record segments separately, then cut. Hard stop at 2:55. A machine-ready prompt plus
-narration, cards, ffmpeg recipe, and QA list live in [`12-DEMO-VIDEO-PROMPT.md`](12-DEMO-VIDEO-PROMPT.md).
+Record segments separately, then cut. Hard stop at 2:55.
 
-| Time | Shot | What to say |
-|---:|---|---|
-| 0:00–0:20 | Landing hero | "A letter of credit pays when documents match. Qlarc makes that rule enforceable on-chain." |
-| 0:20–0:45 | Dashboard | Five seeded LCs in five states; point at the settled one and the discrepant one. |
-| 0:45–1:10 | LC detail | Parties, fUSD amount, Merkle root, both approvals, EVM/Native timeline. |
-| 1:10–1:35 | Verifier (LC 1) | "It re-checks the role signatures from calldata, proves each disclosed document against the root, and matches every note to the Native receipt from the contract's qor1 address." |
-| 1:35–1:55 | Verifier (tampered) | Show a failing fixture: changed note, wrong sender, or broken proof. |
-| 1:55–2:15 | Discrepancy LC | Reason hash, arbitration deadline, bounded path. |
-| 2:15–2:35 | Contract + explorer | Immutable contract, no owner, real tx hashes, both lanes. |
-| 2:35–2:55 | Honesty card | "It proves signatures and inclusion, not that the document is genuine." |
+The shot list, narration, card sequencing, pipeline and QA gate live in
+[`12-DEMO-VIDEO-PROMPT.md`](12-DEMO-VIDEO-PROMPT.md) and are driven by
+[`tools/video/segments.json`](../tools/video/segments.json) — edit the JSON, not a table in
+prose, or the voiceover and the captions drift apart.
+
+```text
+01-hero 20s · 02-dashboard 25s · 03-lc-detail 25s · 04-verify-pass 25s
+05-verify-fail 20s · 06-discrepancy 20s · 07-contract 20s · 08-close 20s   = 2:55
+```
 
 **Do not** show a mock transaction, a fake metric, or an unlabelled demo value.
 
