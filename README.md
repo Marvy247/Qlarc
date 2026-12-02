@@ -1,5 +1,7 @@
 # Qlarc
 
+[![Built on QoreChain](https://build.qorechain.io/badge/qlarc.svg)](https://build.qorechain.io/p/qlarc)
+
 **Quantum-safe letters of credit that settle only when the documents, the signatures,
 and the receipt all line up — across QoreChain's EVM and Native lanes.**
 
